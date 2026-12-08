@@ -20,7 +20,7 @@
 -->
 
 <!-- MasterHead -->
-<a href="">
+<a href="https://linktr.ee/ikundanpatil">
   <img width="100%" src="https://github.com/ikundanpatil/kundanpatil/blob/main/Animated-bg.gif" alt="Fallout GIF"/>
 </a>
 
